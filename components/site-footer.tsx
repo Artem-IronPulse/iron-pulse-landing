@@ -117,9 +117,7 @@ export function SiteFooter() {
                 Правила оплаты и возврата
               </a>
               <a
-                href="/offer.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/offer"
                 className="text-sm text-neutral-500 transition-colors hover:text-emerald-500"
               >
                 Договор публичной оферты
