@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { offerDocument } from "@/lib/public-offer";
+import { offerDocument } from "../offer-document";
 
 export const metadata: Metadata = {
   title: "Публичный договор-оферта | Железный Пульс",
