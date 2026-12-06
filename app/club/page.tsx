@@ -39,7 +39,9 @@ const FITS = [
 ];
 
 const DOES_NOT_FIT = [
-  "вам нужна реабилитация после травм, индивидуальный разбор видео вашей техники или ежедневный личный контроль тренера в мессенджере (для этого существуют форматы индивидуального ведения).",
+  "вам нужна реабилитация после травм или работа с острыми болями и грыжами;",
+  "нужен индивидуальный разбор видео вашей техники упражнений;",
+  "требуется ежедневный личный контроль тренера в мессенджере (для этого существуют форматы индивидуального ведения).",
 ];
 
 const STEPS = [
@@ -50,8 +52,8 @@ const STEPS = [
 
 const BENEFITS = [
   "3 системных поста в неделю",
-  "старт с готовой базой материалов",
-  "отмена в любой момент (без скрытых автосписаний)",
+  "Старт с готовой базой материалов",
+  "Отмена в любой момент (без скрытых автосписаний)",
 ];
 
 const ctaClass =
@@ -77,7 +79,7 @@ export default function ClubPage() {
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
               Системные тренировки в зале и понятное питание из обычных белорусских
               продуктов от тренера с 17-летним стажем. Без дорогих марафонов, воды и
-              вреда для суставов
+              вреда для суставов.
             </p>
             <div className="mt-8 max-w-xl">
               <ClubLeadLink href={TELEGRAM_CLUB_URL} className={ctaClass}>
@@ -119,7 +121,7 @@ export default function ClubPage() {
               Честный фильтр: кому подходит, а кому нет
             </h2>
             <div className="mt-8 grid gap-4 md:grid-cols-2">
-              <div className="rounded-3xl border border-accent/35 bg-accent/[0.07] p-5 sm:p-7">
+              <div className="h-full rounded-3xl border border-accent/35 bg-accent/[0.07] p-5 sm:p-7">
                 <h3 className="font-heading text-lg tracking-tight text-accent">
                   Подойдет, если:
                 </h3>
@@ -135,7 +137,7 @@ export default function ClubPage() {
                   ))}
                 </ul>
               </div>
-              <div className="rounded-3xl border border-white/10 bg-black/30 p-5 sm:p-7">
+              <div className="h-full rounded-3xl border border-white/10 bg-black/30 p-5 sm:p-7">
                 <h3 className="font-heading text-lg tracking-tight text-zinc-200">
                   НЕ подойдет, если:
                 </h3>
@@ -205,11 +207,12 @@ export default function ClubPage() {
                     Зайти в предзапись в Telegram
                   </ClubLeadLink>
                   <p className="mt-4 text-sm leading-relaxed text-zinc-500">
+                    Оплачивая доступ, вы соглашаетесь с условиями{" "}
                     <a
                       href="/club/offer"
-                      className="inline-flex min-h-11 items-center justify-center underline decoration-white/20 underline-offset-4 transition-colors hover:text-accent"
+                      className="whitespace-nowrap underline decoration-white/20 underline-offset-4 transition-colors hover:text-accent"
                     >
-                      Оплачивая доступ, вы соглашаетесь с условиями Публичной оферты
+                      Публичной оферты
                     </a>
                   </p>
                 </div>
@@ -229,13 +232,16 @@ export default function ClubPage() {
             >
               mc_orion@mail.ru
             </a>
-            , тел.{" "}
-            <a
-              href="tel:+375295114184"
-              className="text-zinc-300 transition-colors hover:text-accent"
-            >
-              +375295114184
-            </a>
+            ,{" "}
+            <span className="whitespace-nowrap">
+              тел.{" "}
+              <a
+                href="tel:+375295114184"
+                className="text-zinc-300 transition-colors hover:text-accent"
+              >
+                +375 (29) 511-41-84
+              </a>
+            </span>
             .
           </p>
           <a
