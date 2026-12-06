@@ -1,4 +1,4 @@
-const TELEGRAM_CLUB_URL = "https://t.me/YOUR_PREREG_CHANNEL";
+const TELEGRAM_CLUB_URL = "https://t.me/+0svO0TCFQUs4NGEy";
 
 import type { Metadata } from "next";
 import { ClubLeadLink } from "./club-lead-link";

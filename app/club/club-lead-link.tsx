@@ -8,10 +8,13 @@ type ClubLeadLinkProps = {
   children: ReactNode;
 };
 
+type MetaPixel = (command: "track", event: "Lead") => void;
+
 export function ClubLeadLink({ href, className, children }: ClubLeadLinkProps) {
   function openClubTelegram() {
-    if (typeof window !== "undefined" && typeof (window as any).fbq === "function") {
-      (window as any).fbq("track", "Lead");
+    const fbq = (window as Window & { fbq?: MetaPixel }).fbq;
+    if (typeof window !== "undefined" && typeof fbq === "function") {
+      fbq("track", "Lead");
     }
   }
 
